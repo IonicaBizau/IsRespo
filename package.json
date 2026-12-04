@@ -58,7 +58,6 @@
     "license_year": "2014\n"
   },
   "homepage": "https://github.com/IonicaBizau/IsRespo",
-  "dependencies": {},
   "devDependencies": {},
   "files": [
     "bin/",
@@ -72,7 +71,6 @@
     "cli.js",
     "index.js",
     "index.d.ts",
-    "package-lock.json",
     "bloggify.js",
     "bloggify.json",
     "bloggify/"
